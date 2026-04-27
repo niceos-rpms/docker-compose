@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:docker:compose:*:*:*:*:*:*:*:*",
+      "reason": "github docker/compose"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:docker-compose:docker-compose:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "ca-certificates",
+      "go"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/docker-compose@2.39.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9700cd681d51b75b8f6008e986fe1396f69364249e31b3e901e60cbe3bf5b2a9",
+  "metadata_format": 2,
+  "package_dir": "docker-compose",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/docker-compose.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "docker-compose-2.39.2.tar.gz",
+        "gost12": "fe403e07e588c67228f500cc6cc0c94243a1e0f0a63b2013f88e04e6c9cfc724",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "docker-compose-2.39.2.tar.gz",
+        "remote_url": null,
+        "sha256": "3d082806391381310ba509a106dafa01c435b86b15818de541afe9d6c68a1cee",
+        "size": 421983,
+        "token": "docker-compose-2.39.2.tar.gz",
+        "wanted": "docker-compose-2.39.2.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.39.2-1",
+    "gost12": "70f788738e90504a65ef5e62c86243de3d2794fec258f7a3775e4bbfea454376",
+    "license": "Apache-2.0",
+    "name_tag": "docker-compose",
+    "preprocessed_sha256": "aebcfd922555f9c10ab44cd196fc669e2d96810adefbb8e7f6821bd39b48e4c3",
+    "release": "1",
+    "sha256": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47",
+    "summary": "Multi-container application orchestration for Docker (Compose V2)",
+    "url": "https://github.com/docker/compose",
+    "version": "2.39.2"
+  },
+  "upstream_hints": {
+    "github": [
+      "docker/compose"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

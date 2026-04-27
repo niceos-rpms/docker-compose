@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "docker-compose",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.39.2-1",
+        "old": "2.39.2-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "docker-compose",
+        "old": "docker-compose"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.39.2",
+        "old": "2.39.2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "docker-compose-2.39.2.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47",
+      "exists_in_core": true,
+      "new_sha256": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47",
+      "old_lock_sha256": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47"
+    },
+    "spec_file": "docker-compose.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "docker-compose",
+  "run_id": "20260427T175349Z"
+}

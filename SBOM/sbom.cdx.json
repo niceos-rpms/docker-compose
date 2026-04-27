@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/docker/compose"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "docker-compose",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "docker-compose"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.39.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9700cd681d51b75b8f6008e986fe1396f69364249e31b3e901e60cbe3bf5b2a9"
+        }
+      ],
+      "purl": "pkg:rpm/docker-compose@2.39.2-1",
+      "type": "library",
+      "version": "2.39.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3d082806391381310ba509a106dafa01c435b86b15818de541afe9d6c68a1cee"
+        }
+      ],
+      "name": "docker-compose-2.39.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "docker-compose-2.39.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "docker-compose-2.39.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/docker/compose"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "docker-compose",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "docker-compose"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.39.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9700cd681d51b75b8f6008e986fe1396f69364249e31b3e901e60cbe3bf5b2a9"
+        }
+      ],
+      "purl": "pkg:rpm/docker-compose@2.39.2-1",
+      "type": "library",
+      "version": "2.39.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

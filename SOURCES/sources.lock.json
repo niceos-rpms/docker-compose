@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "docker-compose-2.39.2.tar.gz",
+      "gost12": "fe403e07e588c67228f500cc6cc0c94243a1e0f0a63b2013f88e04e6c9cfc724",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "docker-compose-2.39.2.tar.gz",
+      "remote_url": null,
+      "sha256": "3d082806391381310ba509a106dafa01c435b86b15818de541afe9d6c68a1cee",
+      "size": 421983,
+      "token": "docker-compose-2.39.2.tar.gz",
+      "wanted": "docker-compose-2.39.2.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "docker-compose",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.39.2-1",
+    "name": "docker-compose",
+    "release": "1",
+    "version": "2.39.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "docker-compose.spec",
+    "gost12": "70f788738e90504a65ef5e62c86243de3d2794fec258f7a3775e4bbfea454376",
+    "preprocessed_sha256": "aebcfd922555f9c10ab44cd196fc669e2d96810adefbb8e7f6821bd39b48e4c3",
+    "sha256": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47"
+  }
+}
