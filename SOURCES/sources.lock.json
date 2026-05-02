@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "docker-compose-2.39.2.tar.gz",
-      "gost12": "fe403e07e588c67228f500cc6cc0c94243a1e0f0a63b2013f88e04e6c9cfc724",
+      "dst_name": "docker-compose-2.39.4.tar.gz",
+      "gost12": "2b28db3f5ed6ef78e1261436f3d6027ddd6a7a9750dd2aee77724f53d7a15535",
       "index": 0,
       "kind": "Source",
-      "pool_path": "docker-compose-2.39.2.tar.gz",
-      "remote_url": null,
-      "sha256": "3d082806391381310ba509a106dafa01c435b86b15818de541afe9d6c68a1cee",
-      "size": 421983,
-      "token": "docker-compose-2.39.2.tar.gz",
-      "wanted": "docker-compose-2.39.2.tar.gz"
+      "pool_path": "docker-compose-2.39.4.tar.gz",
+      "remote_url": "https://github.com/docker/compose/archive/refs/tags/v2.39.4.tar.gz#docker-compose-2.39.4.tar.gz",
+      "sha256": "8f3db575b2533dfc0b04e233050593f0d9a435a117cc8b8653b4e89f0813857c",
+      "size": 423999,
+      "token": "https://github.com/docker/compose/archive/refs/tags/v2.39.4.tar.gz#docker-compose-2.39.4.tar.gz",
+      "wanted": "docker-compose-2.39.4.tar.gz"
     }
   ],
   "lock_format": 2,
@@ -23,10 +23,10 @@
     "dir": "docker-compose",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "2.39.2-1",
+    "evr": "2.39.4-1",
     "name": "docker-compose",
     "release": "1",
-    "version": "2.39.2"
+    "version": "2.39.4"
   },
   "rpmspec_context": {
     "defines": [],
@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "docker-compose.spec",
-    "gost12": "70f788738e90504a65ef5e62c86243de3d2794fec258f7a3775e4bbfea454376",
-    "preprocessed_sha256": "aebcfd922555f9c10ab44cd196fc669e2d96810adefbb8e7f6821bd39b48e4c3",
-    "sha256": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47"
+    "gost12": "079482e3eae09041e5987a8208f745a9b554d82b91da4b70dbe0d51737c9222d",
+    "preprocessed_sha256": "ab77317ccc7bf015b4f521910527fb1af647a178edd97d28df5d1d3b678dc1da",
+    "sha256": "17171124f13bed42014668eeea4cea00ad743c000d3e8f85fa5a03d84fdec6ff"
   }
 }

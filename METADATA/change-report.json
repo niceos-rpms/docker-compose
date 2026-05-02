@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:docker-compose-2.39.4.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "docker-compose",
     "package_fields": {
@@ -9,8 +15,8 @@
         "old": null
       },
       "evr": {
-        "changed": false,
-        "new": "2.39.2-1",
+        "changed": true,
+        "new": "2.39.4-1",
         "old": "2.39.2-1"
       },
       "name": {
@@ -24,28 +30,30 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "2.39.2",
+        "changed": true,
+        "new": "2.39.4",
         "old": "2.39.2"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "docker-compose-2.39.4.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "docker-compose-2.39.2.tar.gz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47",
+      "changed_vs_lock": true,
+      "dst_sha256": "17171124f13bed42014668eeea4cea00ad743c000d3e8f85fa5a03d84fdec6ff",
       "exists_in_core": true,
-      "new_sha256": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47",
+      "new_sha256": "17171124f13bed42014668eeea4cea00ad743c000d3e8f85fa5a03d84fdec6ff",
       "old_lock_sha256": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47"
     },
     "spec_file": "docker-compose.spec",
@@ -59,5 +67,5 @@
   },
   "mode": "update",
   "package": "docker-compose",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260502T101304Z"
 }

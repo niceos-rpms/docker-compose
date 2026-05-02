@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "2.39.2-1"
+          "value": "2.39.4-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47"
+          "value": "17171124f13bed42014668eeea4cea00ad743c000d3e8f85fa5a03d84fdec6ff"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "9700cd681d51b75b8f6008e986fe1396f69364249e31b3e901e60cbe3bf5b2a9"
+          "value": "788916cd95016a44c86dad1451d496d400f1227d44139065bd4c030bab594c8d"
         }
       ],
-      "purl": "pkg:rpm/docker-compose@2.39.2-1",
+      "purl": "pkg:rpm/docker-compose@2.39.4-1",
       "type": "library",
-      "version": "2.39.2-1"
+      "version": "2.39.4-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "3d082806391381310ba509a106dafa01c435b86b15818de541afe9d6c68a1cee"
+          "content": "8f3db575b2533dfc0b04e233050593f0d9a435a117cc8b8653b4e89f0813857c"
         }
       ],
-      "name": "docker-compose-2.39.2.tar.gz",
+      "name": "docker-compose-2.39.4.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "docker-compose-2.39.2.tar.gz"
+          "value": "https://github.com/docker/compose/archive/refs/tags/v2.39.4.tar.gz#docker-compose-2.39.4.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "docker-compose-2.39.2.tar.gz"
+          "value": "docker-compose-2.39.4.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "2.39.2-1"
+          "value": "2.39.4-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "140b082f5a04c8386753421dd5cc34f86824a3871acbc2b07b958c2228b31b47"
+          "value": "17171124f13bed42014668eeea4cea00ad743c000d3e8f85fa5a03d84fdec6ff"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "9700cd681d51b75b8f6008e986fe1396f69364249e31b3e901e60cbe3bf5b2a9"
+          "value": "788916cd95016a44c86dad1451d496d400f1227d44139065bd4c030bab594c8d"
         }
       ],
-      "purl": "pkg:rpm/docker-compose@2.39.2-1",
+      "purl": "pkg:rpm/docker-compose@2.39.4-1",
       "type": "library",
-      "version": "2.39.2-1"
+      "version": "2.39.4-1"
     },
     "tools": [
       {
