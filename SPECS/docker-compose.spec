@@ -5,7 +5,7 @@
 %global plugins_dir %{_libexecdir}/docker/cli-plugins
 
 Name:           docker-compose
-Version:        2.39.2
+Version:        2.39.4
 Release:        1%{?dist}
 Summary:        Multi-container application orchestration for Docker (Compose V2)
 Summary(ru):    Оркестрация многоконтейнерных приложений для Docker (Compose V2)
@@ -81,5 +81,14 @@ test "$ver" = %{version} \
 %{plugins_dir}/%{name}
 
 %changelog
+* Sat May 02 2026 NiceOS Team <support@niceos.ru> - 2.39.4-1
+- EN: * Update docker-compose to 2.39.4.
+- Refresh upstream source archive and package metadata.
+- Include upstream fixes for `volume ls`, TLS `build with bake`, and piped-stdin `run` TTY handling.
+- RU: * Обновлён docker-compose до 2.39.4.
+- Обновлены upstream-исходники и метаданные пакета.
+- Включены исправления upstream для `volume ls`, `build with bake` через TLS и поведения `run` при piped stdin.
+
+
 * Mon Jan 12 2026 NiceOS Team <niceos@ncsgp.ru> - 2.39.2-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
